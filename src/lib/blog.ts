@@ -24,7 +24,7 @@ export type MDXFileData = FrontmatterParseResult & {
   slug: string
 }
 
-// What list views need; keeps post bodies out of client component props.
+// What list views need: a post without its body.
 export type PostSummary = Pick<MDXFileData, "slug" | "metadata">
 
 // Every post, drafts included, in no particular order.
